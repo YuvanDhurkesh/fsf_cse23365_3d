@@ -1,0 +1,127 @@
+.calculator-container {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 30px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.display-screen {
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 80px;
+  overflow: hidden;
+}
+
+.input-text {
+  color: #fff;
+  font-size: 1.5rem;
+  font-family: 'Courier New', monospace;
+  word-break: break-all;
+  outline: none;
+  border: none;
+  background: transparent;
+  width: 100%;
+  text-align: right;
+}
+
+.result-text {
+  color: #4ade80;
+  font-size: 1rem;
+  margin-top: 5px;
+  min-height: 1.2em;
+}
+
+.btn-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 12px;
+  padding: 15px;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.btn:active {
+  transform: scale(0.95);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.btn-op {
+  background: rgba(255, 159, 67, 0.2);
+  color: #fea;
+}
+
+.btn-op:hover {
+  background: rgba(255, 159, 67, 0.4);
+}
+
+.btn-clear {
+  background: rgba(238, 82, 83, 0.2);
+  color: #ff6b6b;
+}
+
+.btn-clear:hover {
+  background: rgba(238, 82, 83, 0.4);
+}
+
+.btn-eq {
+  background: rgba(16, 172, 132, 0.3);
+  color: #55efc4;
+  grid-column: span 2;
+}
+
+.btn-eq:hover {
+  background: rgba(16, 172, 132, 0.5);
+}
+
+.string-ops-label {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.9rem;
+  margin-top: 10px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.string-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.btn-str {
+  background: rgba(52, 152, 219, 0.2);
+  font-size: 0.8rem;
+  padding: 12px 5px;
+}
+
+.btn-str:hover {
+  background: rgba(52, 152, 219, 0.4);
+}
